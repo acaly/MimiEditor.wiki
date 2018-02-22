@@ -1,6 +1,7 @@
 Notes
 
-* Environment: Intel Core i7 7700HQ. RAM 16 GB.
+* Compiled with VC++ 2017. Configuration x64 Release.
+* Environment: Intel Core i7 7700HQ. RAM 16 GB. Windows 10.
 * Test using sqlite3.c (source amalgamation, 7.0 MB).
 
 CPU time:
